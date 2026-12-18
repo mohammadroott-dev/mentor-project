@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100vh;
+            background-color: #fff;
+        }
+        header {
+            display: flex;
+            justify-content: flex-end;
+            padding: 16px;
+            gap: 15px;
+            align-items: center;
+            font-size: 13px;
+        }
+        header a {
+            color: rgba(0,0,0,0.87);
+            text-decoration: none;
+            margin-left: 15px;
+        }
+        header a:hover {
+            text-decoration: underline;
+        }
+        .main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: -10vh;
+        }
+        .logo {
+            font-size: 90px;
+            font-weight: 500;
+            margin-bottom: 26px;
+            letter-spacing: -4px;
+        }
+        .logo span:nth-child(1) { color: #4285F4; }
+        .logo span:nth-child(2) { color: #EA4335; }
+        .logo span:nth-child(3) { color: #FBBC05; }
+        .logo span:nth-child(4) { color: #4285F4; }
+        .logo span:nth-child(5) { color: #34A853; }
+        .logo span:nth-child(6) { color: #EA4335; }
+        
+        .search-bar {
+            display: flex;
+            align-items: center;
+            width: 582px;
+            height: 44px;
+            border: 1px solid #dfe1e5;
+            border-radius: 24px;
+            padding: 0 14px;
+            transition: box-shadow 0.2s;
+            cursor: pointer;
+        }
+        .search-bar:hover {
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+            border-color: rgba(223,225,229,0);
+        }
+        .search-bar input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            background: transparent;
+            padding-left: 10px;
+            pointer-events: none; 
+        }
+        .buttons {
+            margin-top: 28px;
+            display: flex;
+            gap: 12px;
+        }
+        .buttons button {
+            background-color: #f8f9fa;
+            border: 1px solid #f8f9fa;
+            border-radius: 4px;
+            color: #3c4043;
+            font-size: 14px;
+            padding: 0 16px;
+            height: 36px;
+            cursor: pointer;
+        }
+        .buttons button:hover {
+            border: 1px solid #dadce0;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+            color: #202124;
+        }
+        footer {
+            background-color: #f2f2f2;
+            font-size: 14px;
+            color: rgba(0,0,0,0.54);
+        }
+        .footer-row {
+            padding: 15px 30px;
+            border-bottom: 1px solid #dadce0;
+        }
+        .footer-row-bottom {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 30px;
+        }
+        .footer-links {
+            display: flex;
+            gap: 27px;
+        }
+        .footer-links a {
+            color: rgba(0,0,0,0.54);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#">Gmail</a>
+        <a href="#">Images</a>
+    </header>
+
+    <div class="main">
+        <div class="logo">
+            <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+        </div>
+        <div class="search-bar" onclick="showBackendAlert()">
+            <input type="text" placeholder="Search Google or type a URL" readonly>
+        </div>
+        <div class="buttons">
+            <button onclick="showBackendAlert()">Google Search</button>
+            <button onclick="showBackendAlert()">I'm Feeling Lucky</button>
+        </div>
+    </div><footer>
+        <div class="footer-row">
+            <span>Iran</span>
+        </div>
+        <div class="footer-row-bottom">
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Advertising</a>
+                <a href="#">Business</a>
+                <a href="#">How Search works</a>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Settings</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showBackendAlert() {
+            alert("هنوز به بک‌اند متصل نیست");
+        } 
+    </script>
+</body>
+</html>
